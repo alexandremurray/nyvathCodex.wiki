@@ -1,11 +1,11 @@
-Welcome to the living archive of the world. This Codex is updated as the adventure unfolds.
+Welcome to the living archive of the world. This is the lost Codex of Nyvath.
 
 ## Explore the World:
 
-- [The Shattered Kingdom](The-Shattered-Kingdom)
-- [Aetherborne Magic](Aetherborne-Magic)
+- [The Fractured Realm](The-Fractured-Realm)
+- [Magicks of Nyvath](Magick)
 - [Factions of Power](Factions-of-Power)
-- [The Known Lands](The-Known-Lands)
+- [The Known](The-Known)
 - [Legends & Myths](Legends-and-Myths)
 - [Historical Timeline](Timeline)
 
